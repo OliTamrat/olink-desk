@@ -51,4 +51,4 @@ conventions of the Olink fleet (Onekof, Dispatch, School Bus).
 2. Surface tradeoffs explicitly before picking.
 3. Durable knowledge graduates to `docs/` (OKM); real decisions end the session
    as an ADR in `docs/decisions/`.
-4. The operational briefing is `PROJECT_BRIEFING.md` (never create CLAUDE.md).
+4. The operational briefing is `PROJECT_BRIEFING.md` (never create AGENTS.md).
